@@ -29,9 +29,9 @@ curr_count = 0
 
 hashset = set(nums)
 
-for i in range(len(nums)):
-    if nums[i] - 1 not in hashset:
-        curr_num = nums[i]
+for num in hashset:
+    if num - 1 not in hashset:
+        curr_num = num
         curr_count = 1
         
         while curr_num + 1 in hashset:
