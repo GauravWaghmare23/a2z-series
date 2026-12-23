@@ -45,6 +45,9 @@ def possible(arr, day, k):
 
 low, high = min(bloomDay), max(bloomDay)
 
+if m*k > len(bloomDay):
+    print("Error Question edge case")
+
 while low <= high:
     mid = low + (high - low) // 2
 
