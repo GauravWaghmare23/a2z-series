@@ -27,17 +27,17 @@ The objective is to build strong problem-solving skills, understand important DS
 | 🗓️ Duration | 2.5 Months |
 | 💻 Language | Python |
 | 📚 Learning Resource | Striver's A2Z DSA Sheet |
-| ✅ Problems Solved | 27 |
+| ✅ Problems Solved | 39 |
 | 🚀 Current Topic | Binary Search |
-| 🔥 Challenge Status | Day 8 |
+| 🔥 Challenge Status | Day 13 |
 
 ## 📈 Progress Tracker
 
 **Overall Progress**
 
-<progress value="11" max="450"></progress>
+<progress value="39" max="450"></progress>
 
-`27 / 450+ Problems`
+`39 / 450+ Problems`
 
 *The total problem count is an approximate tracking target, not an exact sheet completion count.*
 
